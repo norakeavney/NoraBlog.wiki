@@ -27,3 +27,14 @@ Add the following content**:
 
 By default, the server runs on port 4000.
 
+##Common Issues
+
+1.Server Not Starting:
+
+Ensure all dependencies are installed with npm install.
+Verify the .env file contains a valid MongoDB connection string.
+
+2.Database Connection Error:
+
+Ensure MongoDB is running or your MongoDB Atlas connection string is correct.
+
