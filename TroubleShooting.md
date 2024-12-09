@@ -7,3 +7,8 @@
 - **Solution**: Run:
   ```bash
   npm install
+
+### 2. **MongoDB Connection Error**
+- **Problem**: The server cannot connect to the database.
+- **Solution**: Ensure MongoDB is running locally or Atlas credentials are correct.
+Check the .env file for a valid MONGO_URI.
