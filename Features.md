@@ -1,8 +1,4 @@
 
----
-
-### **Features**
-```markdown
 # Features
 
 ## Overview
